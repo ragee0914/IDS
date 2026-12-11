@@ -7,13 +7,15 @@ The project compares a logistic-regression baseline and a random-forest candidat
 ## Project Files
 
 - `Midterm_Steam_ML_Notebook.ipynb` - end-to-end Python notebook
-- `games.csv` - source Steam games dataset (71,716 rows)
+- `games.csv` - source Steam games dataset (71,716 rows; download using the link below)
 - `Steam_Midterm_Code_and_Results.docx` / `.pdf` - code and results report
 - `IDS_K44_Group1_PredictingCommercialSuccess_ProjectProposal1.docx` / `.pdf` - project proposal
 - `Midterm Project Presentation.mp4` - final project presentation
 - `Code Walkthrough.mp4` - code walkthrough
 
 ## Dataset
+
+Download [`games.csv` from Google Drive](https://drive.google.com/file/d/1Z-_tG3NLRs4UAgo4IIR5FcFJmaeiH-v6/view?usp=sharing). Make sure the file is named `games.csv` after downloading. The dataset is hosted externally because of its file size.
 
 The source dataset contains 71,716 Steam games and fields including:
 
